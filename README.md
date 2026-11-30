@@ -1,6 +1,6 @@
 # 自在游社 · Freeplay Club — MOD HUB
 
-0.6.37 将七个游戏的功能按类别排列，并提供单个、全部及可选自动退出后台修改器。框架与各游戏模块分别更新。现有玩家先更新框架，再在仁王 3 横幅更新模块。
+0.6.38 将七个游戏的功能按类别排列，并提供单个、全部及可选自动退出后台修改器。框架、已安装模块更新和首次下载模块分别操作。已有玩家在程序内升级即可。
 
 按自己的节奏，玩喜欢的游戏。**Play your way.**
 
@@ -10,14 +10,22 @@
 
 ### [Download the portable Windows ZIP](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip)
 
-**当前文件：MOD HUB 0.6.37 社区预览，含七款游戏完整模块。固定地址，后续更新沿用同一链接。**
+**当前文件：MOD HUB 0.6.38 社区预览，含七款游戏完整模块。固定地址，后续更新沿用同一链接。**
 
-**Current package: MOD HUB 0.6.37 community preview, including seven complete game modules. This download address stays the same for future approved updates.**
+**Current package: MOD HUB 0.6.38 community preview, including seven complete game modules. This download address stays the same for future approved updates.**
 
 旧 `modhub-stable` 下载别名已锁定并保留旧版；当前固定ZIP使用上方新入口，程序内升级继续有效。
 The old immutable alias retains its archived version; use the fixed download above for current packages. In-app updates continue normally.
 
-[版本记录 / Release notes](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/tag/v0.6.37) · [SHA-256](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip.sha256)
+[首次可下载纯框架 / Framework-only ZIP](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/v0.6.38/ModHub-Framework-v0.6.38.zip) · [版本记录 / Release notes](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/tag/v0.6.38) · [SHA-256](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip.sha256)
+
+### 从旧版升级 / Upgrade from an older release
+
+已有便携版的玩家可直接更新框架，设置、已安装模块和上一版保留。单个游戏的旧模块请从它自己的横幅更新。新游戏可点击「下载模块」，程序会下载并核验所选模块。启动连接由玩家决定。
+
+从 0.3.1 起，使用原程序内的更新入口即可。0.2.1 没有内置更新器，0.3.0 使用早期的更新格式。这两版可先将[官方 0.3.1 过渡版](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/tag/v0.3.1)解压到新的文件夹并运行，再使用程序内更新。原目录可以保留。
+
+Use the updater in 0.3.1 and later. The earliest 0.2.1 preview and legacy 0.3.0 use the official 0.3.1 transition build once. Extract it into a separate folder, run it, and update from the app.
 
 ### 官方来源与文件校验 / Official source and integrity
 
