@@ -1,6 +1,6 @@
 # 自在游社 · Freeplay Club — MOD HUB
 
-0.6.29按选定设计更新桌面界面：紧凑缩略图游戏库、统一功能表、独立开关、可直接输入的加减倍率控件，以及固定的连接/启动/停用操作栏。Water TD将点数收益与防守建造分组；长列表仍可滚动，手动操作和快捷键设置保留。七个游戏模块原包、游戏兼容范围、设置及回退版本保留，重新打开不会自动连接。
+0.6.37 将七个游戏的功能按类别排列，并提供单个、全部及可选自动退出后台修改器。框架与各游戏模块分别更新。现有玩家先更新框架，再在仁王 3 横幅更新模块。
 
 按自己的节奏，玩喜欢的游戏。**Play your way.**
 
@@ -10,14 +10,14 @@
 
 ### [Download the portable Windows ZIP](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip)
 
-**当前文件：MOD HUB 0.6.29 社区预览，含七款游戏完整模块。固定地址，后续更新沿用同一链接。**
+**当前文件：MOD HUB 0.6.37 社区预览，含七款游戏完整模块。固定地址，后续更新沿用同一链接。**
 
-**Current package: MOD HUB 0.6.29 community preview, including seven complete game modules. This download address stays the same for future approved updates.**
+**Current package: MOD HUB 0.6.37 community preview, including seven complete game modules. This download address stays the same for future approved updates.**
 
 旧 `modhub-stable` 下载别名已锁定并保留旧版；当前固定ZIP使用上方新入口，程序内升级继续有效。
 The old immutable alias retains its archived version; use the fixed download above for current packages. In-app updates continue normally.
 
-[版本记录 / Release notes](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/tag/v0.6.29) · [SHA-256](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip.sha256)
+[版本记录 / Release notes](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/tag/v0.6.37) · [SHA-256](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip.sha256)
 
 ### 官方来源与文件校验 / Official source and integrity
 
@@ -38,6 +38,13 @@ The official release repository is **Roam2026/freeplay-mod-hub-releases**. Compa
 
 If Windows reports missing **.NET Framework 4.8**, open [Microsoft's official download page](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48), choose **Runtime**, install it and restart Windows if requested, then reopen the tool. No Developer Pack, SDK or Python is needed. An installed 4.8.1 is compatible; no reinstall is needed if the app already starts. The system runtime is not bundled in the ZIP; installing it may require administrator rights.
 <!-- dotnet-runtime-help:end -->
+
+### Windows 安全中心 / Windows Security
+
+遇到 Defender 拦截时，先核对下载来源和 SHA-256。确认信任官方包后，可以在「Windows 安全中心 → 病毒和威胁防护 → 管理设置 → 添加或删除排除项 → 添加排除项 → 文件夹」选择装有 GameModHub.exe 的专用便携目录。排除会跳过该目录的实时扫描，保持其他目录和实时保护开启。此项可在同一页面移除。 [微软说明](https://support.microsoft.com/zh-cn/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app)
+
+If Defender interferes, verify the official download and SHA-256 first. If you trust that build, use Windows Security → Virus & threat protection → Manage settings → Add or remove exclusions → Add an exclusion → Folder, then select only the dedicated portable folder containing GameModHub.exe. Keep real-time protection enabled for the rest of the system. Remove the exclusion from the same page when needed. [Microsoft guide](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app)
+
 
 ## 中文
 
@@ -70,7 +77,7 @@ If Windows reports missing **.NET Framework 4.8**, open [Microsoft's official do
 
 保留高DPI文字和控件布局修复；保留独立框架/模块设置和安全回退升级。0.5.1已撤回，现有用户可从程序内更新。
 
-下载、设置、收藏、模块和备份默认保存在平台目录，可以整体移动，也可指定其他存储位置。框架和游戏模块独立更新；关闭框架会保留后台修改器。需要停用时使用游戏卡片、“停用全部”或相应托盘菜单。
+下载、设置、收藏、模块和备份默认保存在平台目录。需要退出后台时，使用「停用并退出全部」或当前游戏的「更多」。可在「平台设置 → 运行与退出」开启自动停止。框架更新重启保留后台修改器。
 
 仁王基础加载器原包不随工具转载。请从[作者页面](https://www.nexusmods.com/nioh3/mods/49?tab=files)取得已支持的v1.0.1并从插件管理导入；已有其他加载器时不要覆盖。首次安装插件后需重启游戏，文件已安装不等于实际加载。
 
