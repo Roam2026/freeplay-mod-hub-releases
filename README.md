@@ -1,6 +1,6 @@
 # 自在游社 · Freeplay Club — MOD HUB
 
-0.6.38 将七个游戏的功能按类别排列，并提供单个、全部及可选自动退出后台修改器。框架、已安装模块更新和首次下载模块分别操作。已有玩家在程序内升级即可。
+0.6.51 新增《进击的巨人 3》整体调速，支持 Steam Build 26917873。在单机中连接模块后，按 H 在 25% 和原速间切换，可在游戏页自设 10%–300%、快捷键与音效。已有玩家可在程序内升级框架。
 
 按自己的节奏，玩喜欢的游戏。**Play your way.**
 
@@ -10,14 +10,14 @@
 
 ### [Download the portable Windows ZIP](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip)
 
-**当前文件：MOD HUB 0.6.38 社区预览，含七款游戏完整模块。固定地址，后续更新沿用同一链接。**
+**当前文件：MOD HUB 0.6.51 社区预览，含十二款游戏完整模块。固定地址，后续更新沿用同一链接。**
 
-**Current package: MOD HUB 0.6.38 community preview, including seven complete game modules. This download address stays the same for future approved updates.**
+**Current package: MOD HUB 0.6.51 community preview, including twelve complete game modules. This download address stays the same for future approved updates.**
 
 旧 `modhub-stable` 下载别名已锁定并保留旧版；当前固定ZIP使用上方新入口，程序内升级继续有效。
 The old immutable alias retains its archived version; use the fixed download above for current packages. In-app updates continue normally.
 
-[首次可下载纯框架 / Framework-only ZIP](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/v0.6.38/ModHub-Framework-v0.6.38.zip) · [版本记录 / Release notes](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/tag/v0.6.38) · [SHA-256](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip.sha256)
+[首次可下载纯框架 / Framework-only ZIP](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/v0.6.51/ModHub-Framework-v0.6.51.zip) · [版本记录 / Release notes](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/tag/v0.6.51) · [SHA-256](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip.sha256)
 
 ### 从旧版升级 / Upgrade from an older release
 
@@ -82,6 +82,7 @@ If Defender interferes, verify the official download and SHA-256 first. If you t
 | 仁王3 | Steam EXE 2.0.2.0 | 模块1.4.0：原七项；另有精力消耗降低、忍术恢复、金币及精华获得倍率 |
 | 影之刃零 | Steam Build 26266538 / 26367565 | 五难度完美格挡窗口固定3倍 |
 | 鬼武者 | Steam Build24769601 / EXE1.0.1.0 | 15项独立战斗、能量、鬼眼、识破与红黄魂收益控制；另有H / 自动子弹时间和音效 |
+| 进击的巨人 3 | Steam Build 26917873 | 单机整体速度 10%–300%，默认 H 切换 25% 与原速 |
 
 保留高DPI文字和控件布局修复；保留独立框架/模块设置和安全回退升级。0.5.1已撤回，现有用户可从程序内更新。
 
