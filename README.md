@@ -1,8 +1,8 @@
 # 自在游社 · Freeplay Club — MOD HUB
 
-0.6.56 在《魅影破坏者：Battle Grounds Ultimate》横幅提供「装备说明」，可离线查阅四种光环和五种大范围道具。横幅也可编辑键盘和本地手柄按键。本地剧情和本地合作支持 10%–300% 战斗速度，默认 H 切换 25% 和原速。P1–P4 各有独立的瞬间过载与能量锁满。支持 Steam Build 20217448。
+0.6.58 支持点击标题展开或收起功能组，并分别记住各游戏的展开状态。《魅影破坏者：Battle Grounds Ultimate》的「装备说明」列出四种光环和五种大范围道具，并支持显示本机提供的游戏原图。横幅也可编辑键盘和本地手柄按键。战斗控制支持 Steam Build 20217448 的本地剧情和本地合作。
 
-MOD HUB 0.6.56 adds an offline guide to all four auras and five Outrange items for Phantom Breaker: Battle Grounds Ultimate. Open Game Controls on the banner to edit keyboard and local controller bindings. On Steam Build 20217448, Story and local co-op support 10%–300% battle speed with independent P1–P4 Overdrive actions and Burst Gauge locks. Press H to toggle 25% and normal speed.
+MOD HUB 0.6.58 lets you collapse feature groups and remembers them for each game. The offline Phantom Breaker equipment guide shows all four auras and five Outrange items, with support for local original icons. The banner also opens keyboard and local controller settings. Battle controls support local Story and local co-op on Steam Build 20217448.
 
 按自己的节奏，玩喜欢的游戏。**Play your way.**
 
@@ -12,14 +12,14 @@ MOD HUB 0.6.56 adds an offline guide to all four auras and five Outrange items f
 
 ### [Download the portable Windows ZIP](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip)
 
-**当前文件：MOD HUB 0.6.56 社区预览，含十三款游戏完整模块。固定地址，后续更新沿用同一链接。**
+**当前文件：MOD HUB 0.6.58 社区预览，含十三款游戏完整模块。固定地址，后续更新沿用同一链接。**
 
-**Current package: MOD HUB 0.6.56 community preview, including thirteen complete game modules. This download address stays the same for future approved updates.**
+**Current package: MOD HUB 0.6.58 community preview, including thirteen complete game modules. This download address stays the same for future approved updates.**
 
 旧 `modhub-stable` 下载别名已锁定并保留旧版；当前固定ZIP使用上方新入口，程序内升级继续有效。
 The old immutable alias retains its archived version; use the fixed download above for current packages. In-app updates continue normally.
 
-[首次可下载纯框架 / Framework-only ZIP](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/v0.6.56/ModHub-Framework-v0.6.56.zip) · [版本记录 / Release notes](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/tag/v0.6.56) · [SHA-256](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip.sha256)
+[首次可下载纯框架 / Framework-only ZIP](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/v0.6.58/ModHub-Framework-v0.6.58.zip) · [版本记录 / Release notes](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/tag/v0.6.58) · [SHA-256](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip.sha256)
 
 ### 从旧版升级 / Upgrade from an older release
 
