@@ -1,6 +1,8 @@
 # 自在游社 · Freeplay Club — MOD HUB
 
-0.6.52 增加《进击的巨人 3》资源倍率。资金、材料入库、角色经验和英雄点数各 1–10 倍，默认 1 倍。Steam Build 26917873 的单机调速继续支持 H 切换和自设 10%–300%。已有玩家可在程序内升级框架。
+0.6.53 接入《魅影破坏者：Battle Grounds Ultimate》。本地剧情和本地合作共用 10%–300% 战斗速度，默认 H 切换 25% 和原速。P1–P4 各有独立的瞬间过载操作。支持 Steam Build 20217448。
+
+MOD HUB 0.6.53 adds Phantom Breaker: Battle Grounds Ultimate on Steam Build 20217448. Story and local co-op support 10%–300% battle speed and independent P1–P4 Overdrive actions. Press H to toggle 25% and normal speed.
 
 按自己的节奏，玩喜欢的游戏。**Play your way.**
 
@@ -10,14 +12,14 @@
 
 ### [Download the portable Windows ZIP](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip)
 
-**当前文件：MOD HUB 0.6.52 社区预览，含十二款游戏完整模块。固定地址，后续更新沿用同一链接。**
+**当前文件：MOD HUB 0.6.53 社区预览，含十三款游戏完整模块。固定地址，后续更新沿用同一链接。**
 
-**Current package: MOD HUB 0.6.52 community preview, including twelve complete game modules. This download address stays the same for future approved updates.**
+**Current package: MOD HUB 0.6.53 community preview, including thirteen complete game modules. This download address stays the same for future approved updates.**
 
 旧 `modhub-stable` 下载别名已锁定并保留旧版；当前固定ZIP使用上方新入口，程序内升级继续有效。
 The old immutable alias retains its archived version; use the fixed download above for current packages. In-app updates continue normally.
 
-[首次可下载纯框架 / Framework-only ZIP](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/v0.6.52/ModHub-Framework-v0.6.52.zip) · [版本记录 / Release notes](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/tag/v0.6.52) · [SHA-256](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip.sha256)
+[首次可下载纯框架 / Framework-only ZIP](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/v0.6.53/ModHub-Framework-v0.6.53.zip) · [版本记录 / Release notes](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/tag/v0.6.53) · [SHA-256](https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/modhub-download/GameModHub-Windows.zip.sha256)
 
 ### 从旧版升级 / Upgrade from an older release
 
@@ -83,6 +85,7 @@ If Defender interferes, verify the official download and SHA-256 first. If you t
 | 影之刃零 | Steam Build 26266538 / 26367565 | 五难度完美格挡窗口固定3倍 |
 | 鬼武者 | Steam Build24769601 / EXE1.0.1.0 | 15项独立战斗、能量、鬼眼、识破与红黄魂收益控制；另有H / 自动子弹时间和音效 |
 | 进击的巨人 3 | Steam Build 26917873 | 单机整体速度 10%–300%。资金、材料入库、角色经验和英雄点数各 1–10 倍 |
+| 魅影破坏者 | Steam v1.04.4163 / Build 20217448 | 本地战斗整体速度 10%–300%，P1–P4 独立瞬间过载 |
 
 保留高DPI文字和控件布局修复；保留独立框架/模块设置和安全回退升级。0.5.1已撤回，现有用户可从程序内更新。
 
