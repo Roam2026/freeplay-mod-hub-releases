@@ -1,9 +1,9 @@
 {
   "Schema": 1,
   "Product": "ComicShelf",
-  "Version": "0.3.20",
-  "PackageUrl": "https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/comicshelf-v0.3.20/ComicShelf-v0.3.20-Windows-x64-Portable.zip",
-  "Sha256": "2622B7FB45A5BA3350C7BC7512B659463AE8AEFC8FFD2EC0D4E85A86F8E03246",
-  "Size": 5222450,
-  "Notes": "设置中新增“清空所有备份”：确认后清理已登记的漫画恢复副本和程序回退备份，显示数量、容量及实际进度；未完成、异常或无法访问的备份保留并报告原因。当前漫画、索引、封面、阅读记录和设置保留。"
+  "Version": "0.3.21",
+  "PackageUrl": "https://github.com/Roam2026/freeplay-mod-hub-releases/releases/download/comicshelf-v0.3.21/ComicShelf-v0.3.21-Windows-x64-Portable.zip",
+  "Sha256": "09D34274A5B5B3D0B84B44C2E87DC39037131B6F20C835AC4D830F37FF8F69DB",
+  "Size": 5241580,
+  "Notes": "可同时打开多本漫画，重复打开会切到已有窗口，翻到下一本沿用原窗。页码栏支持 Shift 连选、Ctrl 点选和批量标记删页，阅读工具栏可直接评星。书架左下角可切换阅读窗口。"
 }
